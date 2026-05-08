@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <main class="container">
+        <h1>Inscripción al Curso</h1>
+        
+        <form action="#">
+            <div class="forms">
+                <label for="nombre">Nombre Completo:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre aquí" required>
+            </div>
+
+            <div class="forms">
+                <label for="email">Correo Electrónico:</label>
+                <input type="email" id="email" name="email" placeholder="ejemplo@correo.com" required>
+            </div>
+
+            <div class="forms">
+                <label for="curso">Selecciona tu Curso:</label>
+                <select id="curso" name="curso">
+                    <option value="diseno">Diseño Web</option>
+                    <option value="programacion">Programación CSS</option>
+                    <option value="marketing">Marketing Digital</option>
+                </select>
+            </div>
+
+            <div class="forms">
+                <label for="comentarios">Comentarios:</label>
+                <textarea id="comentarios" name="comentarios" rows="4" placeholder="¿Tienes alguna duda?"></textarea>
+            </div>
+
+            <button type="submit" class="sub">Enviar Formulario</button>
+        </form>
+    </main>
+
+</body>
+</html>
